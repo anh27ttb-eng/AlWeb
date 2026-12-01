@@ -1,0 +1,100 @@
+html
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>健行資工前端網頁設計期中考</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body, html {
+            width: 100%;
+            height: 100%;
+            background-color: pink;
+            font-family: "Microsoft JhengHei", sans-serif;
+        }
+        /* 整體容器縱向排列 */
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: 100%;
+        }
+        /* 上方標題區塊 */
+        .top-frame {
+            height: 25%;
+            border-bottom: 5px solid #d3d3d3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        /* 下方左右分割區塊的容器 */
+        .bottom-container {
+            display: flex;
+            flex-direction: row;
+            height: 75%;
+        }
+        /* 左側學號區塊 */
+        .left-frame {
+            width: 20%;
+            border-right: 5px solid #d3d3d3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 20px;
+            font-size: 28px;
+            line-height: 1.6;
+        }
+        /* 右側姓名區塊 */
+        .right-frame {
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            font-size: 45px;
+            letter-spacing: 10px;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- 區塊一：上方標題 -->
+        <div class="top-frame">
+            健行資工前端網頁設計期中考
+        </div>
+        
+        <div class="bottom-container">
+            <!-- 區塊二：左側學號 -->
+            <div class="left-frame">
+                <div>學號</div>
+                <div>r</div>
+                <div>1</div>
+                <div>1</div>
+                <div>2</div>
+                <div>1</div>
+                <div>3</div>
+                <div>0</div>
+                <div>3</div>
+                <div>7</div>
+            </div>
+            
+            <!-- 區塊三：右側姓名 -->
+            <div class="right-frame">
+                <div>楊</div>
+                <div>氏</div>
+                <div>映</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
